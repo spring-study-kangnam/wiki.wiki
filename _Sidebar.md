@@ -1,1 +1,1 @@
-(팀공간)[https://github.com/orgs/spring-study-kangnam/teams/study]
+[팀공간](https://github.com/orgs/spring-study-kangnam/teams/study)
