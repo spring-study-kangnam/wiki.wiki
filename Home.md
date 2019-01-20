@@ -1,6 +1,3 @@
-
-# WIKI
-
 # 토비의 스프링
 ## 토비의 스프링 1장
 * [남윤 - Spring-DI Injection 소개](https://github.com/spring-study-kangnam/wiki/wiki/Spring-DI)
