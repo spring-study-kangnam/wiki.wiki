@@ -10,6 +10,8 @@
 * [민완]()
 * [범균](https://github.com/spring-study-kangnam/wiki/wiki/%5B%EC%B5%9C%EB%B2%94%EA%B7%A0%5D-%ED%85%8C%EC%8A%A4%ED%8A%B8)
 
+## 토비의 스프링 3장
+* [범균](https://github.com/spring-study-kangnam/wiki/wiki/%5B%EC%B5%9C%EB%B2%94%EA%B7%A0%5D-3%EC%9E%A5-%ED%85%9C%ED%94%8C%EB%A6%BF)
 
 # 세션
 ## Batch
